@@ -1,4 +1,4 @@
-# Dot Examples
+
 
 Work in progress on mts-wip branch.
 
@@ -15,7 +15,6 @@ https://github.com/MultiTechSystems/zephyr/tree/mts-wip/samples/boards/multitech
   - Support for built-in flash and eeprom and SX1262 radio
 - xDot ES : multitech_xdot_es
   - Support for external flash and SX1262 radio
-
 
 # Build instructions
 
@@ -36,7 +35,32 @@ west build --board multitech_xdot_es --build-dir build/xdot-es/lorawan_shell zep
 
 
 
-# LoRaWAN Shell Commands
+# Dot Examples
+
+## Flash
+Simple example of reading/writing FLASH device on boot
+
+## EEPROM
+Simple example of reading/writing EEPROM device on boot
+
+## LoRaWAN
+### Certification
+LCTT Certification test application
+
+Simple modification to LoRaMAC-node is needed to pass ADR tests. Add StopRetransmission when ChannelsNbTrans is updated by LinkADRReq, otherwise retransmissions start with the previous uplink packet being resent.
+
+zephyrproject\modules\lib\loramac-node\src\mac\LoRaMac.c
+2291                            Nvm.MacGroup1.ChannelsTxPower = linkAdrTxPower;
+2292                            Nvm.MacGroup2.MacParams.ChannelsNbTrans = linkAdrNbRep;
+2293                            StopRetransmission();
+2294                        }
+
+### LoRaWAN Shell
+
+Simple example of saving device credentials to FLASH/EEPROM for OTA Join. Packets can be sent after joining the network.
+Saving to NVM will use the beginning of the device memory. For production level code a wear-leveling algorithm would be needed.
+
+#### LoRaWAN Shell Commands
 
 uart:~$ lw help
    lw - LoRaWAN Commands
