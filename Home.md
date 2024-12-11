@@ -62,7 +62,7 @@ Saving to NVM will use the beginning of the device memory. For production level 
 
 #### LoRaWAN Shell Commands
 
-uart:~$ lw help
+```uart:~$ lw help
    lw - LoRaWAN Commands
    Subcommands:
    deveui   : Set/get [deveui:HEX8]
@@ -77,4 +77,4 @@ uart:~$ lw joineui 1122334455667788
 uart:~$ lw appkey 11223344556677881122334455667788
 uart:~$ lw save
 uart:~$ lw join
-uart:~$ lw send 1 0 FFEEDD
+uart:~$ lw send 1 0 FFEEDD```
