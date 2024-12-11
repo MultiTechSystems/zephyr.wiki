@@ -77,4 +77,4 @@ uart:~$ lw joineui 1122334455667788
 uart:~$ lw appkey 11223344556677881122334455667788
 uart:~$ lw save
 uart:~$ lw join
-uart:~$ lw send 1 0 FFEEDD```
+uart:~$ lw send 1 0 FFEEDD
