@@ -57,10 +57,10 @@ LCTT Certification test application
 Simple modification to LoRaMAC-node is needed to pass ADR tests. Add StopRetransmission when ChannelsNbTrans is updated by LinkADRReq, otherwise retransmissions start with the previous uplink packet being resent.
 
 zephyrproject\modules\lib\loramac-node\src\mac\LoRaMac.c
-2291                            Nvm.MacGroup1.ChannelsTxPower = linkAdrTxPower;
-2292                            Nvm.MacGroup2.MacParams.ChannelsNbTrans = linkAdrNbRep;
-2293                            StopRetransmission();
-2294                        }
+`2291                            Nvm.MacGroup1.ChannelsTxPower = linkAdrTxPower;`
+`2292                            Nvm.MacGroup2.MacParams.ChannelsNbTrans = linkAdrNbRep;`
+`2293                            StopRetransmission();`
+`2294                        }`
 
 ### LoRaWAN Shell
 
