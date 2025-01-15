@@ -61,7 +61,9 @@ zephyrproject\modules\lib\loramac-node\src\mac\LoRaMac.c
 ```2291                            Nvm.MacGroup1.ChannelsTxPower = linkAdrTxPower;
 2292                            Nvm.MacGroup2.MacParams.ChannelsNbTrans = linkAdrNbRep;
 2293                            StopRetransmission();
-2294                        }```
+2294                        }
+```
+
 
 ### LoRaWAN Shell
 
