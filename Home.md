@@ -24,6 +24,8 @@ https://github.com/MultiTechSystems/zephyr/tree/mts-wip/samples/boards/multitech
 ## Defining the channel plan using command line options
 `west build --board multitech_mdot --build-dir build/mdot/lorawan_shell zephyr/samples/boards/multitech/lorawan/shell -- -DCONFIG_LORAMAC_REGION_AU915=n -DCONFIG_LORAMAC_REGION_US915=n -DCONFIG_LORAMAC_REGION_EU868=n -DCONFIG_LORAMAC_REGION_EU868=y`
 
+Otherwise this can be set in prj.conf for the sample application.
+
 ## xDot 
 `west build --board multitech_xdot --build-dir build/xdot/lorawan_shell zephyr/samples/boards/multitech/lorawan/shell`
 
