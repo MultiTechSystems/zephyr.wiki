@@ -45,6 +45,10 @@ Simple example of reading/writing FLASH device on boot
 ## EEPROM
 Simple example of reading/writing EEPROM device on boot
 
+## LoRa
+zephyr/samples/drivers/lora/send
+zephyr/samples/drivers/lora/receive
+
 ## LoRaWAN
 ### Certification
 LCTT Certification test application
